@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dozecast: a podcast player for falling asleep</title>
+<meta name="description" content="Dozecast is an Android podcast player for bedtime. The sleep timer starts itself, the volume fades out, and your place is kept.">
+<link rel="icon" href="dozecast/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#120f18;color:#f6e9d9;font:18px/1.6 Karla,system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-right)) 56px max(20px,env(safe-area-inset-left))}
+a{color:#f0b878}.brand{display:flex;align-items:center;gap:12px;font:1.3rem 'Young Serif',serif}.brand img{width:44px;border-radius:11px}
+h1,h2{font-family:'Young Serif',serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 20px}h2{font-size:1.5rem;margin:0 0 10px}
+p{color:#d3bfae;margin:0;max-width:36em}
+.row{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center;padding:64px 0}.row.flip>img{order:-1}
+.row>img{width:100%;max-width:320px;height:auto;justify-self:center;border-radius:24px;border:1px solid #3d3142}
+.status{margin-top:28px;color:#f0b878;font-weight:600}
+footer{border-top:1px solid #33293a;padding-top:24px;font-size:.92rem;color:#a8978c}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:32px;padding:40px 0}.row.flip>img{order:0}}
+</style></head><body><div class="wrap">
+<div class="brand"><img src="dozecast/icon.png" alt="">Dozecast</div>
+<main>
+<section class="row"><div><h1>Podcasts that let you fall asleep</h1><p>Press play and close your eyes. The sleep timer starts on its own, the volume fades out slowly, and the episode waits for you tomorrow.</p><p class="status">Coming to Google Play · Android 7.0 or later</p></div>
+<img src="dozecast/player.png" width="824" height="1464" alt="Dozecast player with a 30 minute sleep timer running"></section>
+<section class="row flip"><div><h2>You fell asleep before it stopped</h2><p>So Dozecast rewinds a couple of minutes when the timer ends. You choose how long the fade lasts and how far it goes back.</p></div>
+<img src="dozecast/settings.png" width="824" height="1464" loading="lazy" alt="Settings for the sleep timer, fade-out and rewind"></section>
+<section class="row"><div><h2>Dark, and quiet about you too</h2><p>Every screen is dim and warm. There is no account, no advertising and no tracking, and your listening history is not sent to us. Search for a show or add any public RSS feed.</p></div>
+<img src="dozecast/library.png" width="824" height="1464" loading="lazy" alt="Dozecast library in dark amber colors"></section>
+</main>
+<footer>Dozecast is made by TR1.eu in Barcelona · <a href="privacy/dozecast.html">Privacy policy</a> · support@itbcn.com</footer>
+</div></body></html>
